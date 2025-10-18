@@ -1,0 +1,68 @@
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f0c88b; /* pale orange like the mock */
+}
+
+/* Fixed-width centered layout area */
+.page {
+  width: 760px; /* fixed width to match the example */
+  margin: 32px auto; /* center horizontally with some top/bottom spacing */
+  background: #fff;
+  /* removed inner border to avoid double vertical lines around header/footer */
+  padding: 0 16px 16px 16px; /* inner spacing like in the image */
+}
+
+header,
+footer {
+  background: #ffffff;
+  border: 2px solid #e6c980; /* light gold border like screenshot */
+  padding: 12px;
+  font-weight: 700;
+  margin-top: 16px;
+}
+
+/* Main 3-column area */
+.content {
+  display: flex;
+  gap: 0; /* columns are separated by their own borders */
+  margin-top: 12px;
+  border-left: 2px solid #e6c980;
+  border-right: 2px solid #e6c980;
+  border-bottom: 2px solid #e6c980;
+  min-height: 320px; /* provide visible height similar to reference */
+}
+
+/* Left and right sidebars have fixed width */
+.sidebar {
+  flex: 0 0 150px; /* fixed width sidebars */
+  border-right: 2px solid #e6c980;
+  padding: 12px;
+  background: #fff;
+  font-weight: 700;
+}
+
+/* Right sidebar: remove the extra right border on last child */
+.sidebar.right {
+  border-right: 0;
+  border-left: 2px solid #e6c980;
+}
+
+/* Main content should flex to fill remaining space */
+.main {
+  flex: 1 1 auto;
+  padding: 12px;
+  background: #fff;
+  font-weight: 700;
+}
+
+/* Small labels inside blocks */
+.label {
+  font-weight: 700;
+}
+
+/* Make sure the footer sits below content with spacing similar to header */
+footer { 
+  margin-top: 12px; 
+}
